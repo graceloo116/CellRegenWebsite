@@ -5,6 +5,15 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CELLREGEN365 | BalanceOil+ 与 AFC 胜肽营养计划 · 马来西亚</title>
 <meta name="description" content="CELLREGEN365 营养计划：BalanceTest 检测、BalanceOil+ 与 AFC 胜肽营养品。WhatsApp 咨询。">
+<link rel="canonical" href="https://cellregenplus.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cellregenplus.com/">
+<meta property="og:title" content="CELLREGEN365 | BalanceOil+ 与 AFC 胜肽营养计划 · 马来西亚">
+<meta property="og:description" content="CELLREGEN365 营养计划：BalanceTest 检测、BalanceOil+ 与 AFC 胜肽营养品。WhatsApp 咨询。">
+<meta property="og:image" content="https://cellregenplus.com/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/logo.webp">
 <style>
 :root{--ink:#14213d;--body:#47536b;--plum:#6b2d7e;--aqua:#1193bd;--mist:#eef6f9;--cream:#fbf8f3;--line:#e3e1ea;--wa:#1fae55;--r:18px}
@@ -142,6 +151,7 @@ dialog::backdrop{background:rgba(10,14,30,.85)}
 .pats strong{line-height:1.5}.pats b{color:var(--plum);font-size:14px}
 .pats small{display:block;font-size:13px;line-height:1.6}.pats i{font-style:normal;opacity:.7;margin-right:6px}
 .pats em{margin-top:auto;font-style:normal;font-size:13px;font-weight:700;color:var(--plum)}
+@media(max-width:760px){nav{gap:8px}nav a{white-space:nowrap}}
 </style>
 </head>
 <body>
@@ -504,9 +514,6 @@ const box=document.getElementById('box');
 $$('.zoom').forEach(i=>i.onclick=()=>{box.firstElementChild.src=i.src;box.showModal()});
 box.onclick=()=>box.close();
 
-/* YouTube 在本地文件里无法内嵌播放，改为开新页 */
-$$('.video').forEach(v=>v.onclick=()=>{const id=v.dataset.yt;if(location.protocol==='file:'){open('https://youtu.be/'+id,'_blank');return}
-if(!v.firstChild){const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1';f.allow='autoplay; encrypted-media; fullscreen';f.allowFullscreen=true;v.append(f)}});
 </script>
 </body>
 </html>
