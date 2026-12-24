@@ -1,6 +1,6 @@
 # CellRegenWebsite
 
-Static site for CELLREGEN365, served by GitHub Pages from `main`.
+Static site for CELLREGENPLUS, served by GitHub Pages from `main`.
 
 - `index.html`: all content, styles and script
 - `img/`: images
